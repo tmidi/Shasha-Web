@@ -1,0 +1,56 @@
+---
+title: Your TV, from your own server
+description: Shasha is a self-hosted IPTV hub for your home network. It shares your provider's connections, records, and follows every viewer from device to device.
+template: splash
+hero:
+  tagline: Shasha is a self-hosted IPTV hub for your home network. It merges your M3U and Xtream sources with guide data, shares your provider's limited connections, and keeps each viewer's profile on the server so any screen picks up where you left off.
+  image:
+    file: ../../assets/mark-violet.svg
+  actions:
+    - text: Get started
+      link: guides/getting-started/
+      icon: right-arrow
+    - text: See all features
+      link: project/features/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Why Shasha
+
+<CardGrid>
+	<Card title="One connection, every viewer" icon="rocket">
+		Everyone watching a channel shares one upstream connection. Recording a channel someone is
+		watching costs nothing extra, and idle sessions give way when you switch.
+	</Card>
+	<Card title="Profiles that follow you" icon="star">
+		Favorites, hidden channels and resume positions live on the server. Pair a new TV with a
+		short code and it already knows you.
+	</Card>
+	<Card title="Channels that stay put" icon="approve-check">
+		Favorites survive provider renames. The same channel from two providers merges into one,
+		with automatic failover.
+	</Card>
+	<Card title="Record, pause and replay" icon="seti:video">
+		A built-in DVR, a live buffer to pause and rewind, and catch-up for providers that archive
+		their channels.
+	</Card>
+	<Card title="Big screen first" icon="laptop">
+		A web app built for the TV as much as the desk, and a native Android TV app driven by a
+		D-pad. Type on the TV with your phone.
+	</Card>
+	<Card title="Private by design" icon="seti:lock">
+		Runs in one Docker container on your hardware. A built-in WireGuard client sends provider
+		traffic through your VPN, with a kill switch.
+	</Card>
+</CardGrid>
+
+## Learn more
+
+<CardGrid>
+	<LinkCard title="Overview" description="What Shasha is, how it works and what sets it apart." href="project/overview/" />
+	<LinkCard title="Features" description="Everything Shasha does today." href="project/features/" />
+	<LinkCard title="Milestones" description="What has shipped and what comes next." href="project/milestones/" />
+	<LinkCard title="Getting started" description="Run Shasha with Docker in a few minutes." href="guides/getting-started/" />
+</CardGrid>
