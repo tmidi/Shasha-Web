@@ -1,0 +1,18 @@
+/* Shasha brand colours (see brand/README.md in tmidi/Shasha). */
+:root {
+	--sl-font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--shasha-violet: #6c5ce7;
+	--sl-color-accent-low: #241f4d;
+	--sl-color-accent: #8a7df0;
+	--sl-color-accent-high: #d6d1fb;
+}
+:root[data-theme='light'] {
+	--sl-color-accent-low: #e3e0fb;
+	--sl-color-accent: #5a49d6;
+	--sl-color-accent-high: #2c2273;
+}
+h1, h2, h3, .hero h1, .site-title {
+	font-family: 'Space Grotesk', var(--sl-font);
+	letter-spacing: -0.02em;
+}
+.hero img { max-width: 14rem; }
